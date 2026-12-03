@@ -4,11 +4,11 @@ Official public Windows binary releases of Zkratord. This repository intentional
 
 ## Download
 
-Download [Zkratord v2.8.26](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.8.26). The release page provides one complete Windows ZIP with Launcher, Unified, Zkrat, and Database executables.
+Download [Zkratord v2.8.27](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.8.27). The release page provides one complete Windows ZIP with Launcher, Unified, Zkrat, and Database executables.
 
-This update fixes automatic capitalization after suffix expansions and one-word sentences, including Text on Tap compatibility output. It also includes the current Shift-key overlap, chord, NumPad decimal and settings-save safeguards. Minimize the Launcher to its icon by the Windows clock; a red circled cross indicates that Unified is not armed.
+This update fixes capitalization exceptions so that standalone `č.` and `p.` do not also match longer words such as `míč.` and `strop.`. It adds notebook system/media key passthrough and improved wake/unlock recovery without reloading vocabularies. The corner dot is green when ready, red when disarmed, and amber during recovery/loading. Minimize the Launcher to its icon by the Windows clock; a red circled cross indicates that Unified is not armed.
 
-Unified uses a single Start/Stop button. Prepared texts are under **List of abbreviations → Texts**; while Unified is running, press **F7** in your text editor to open the player.
+Unified uses a single Start/Stop button. Prepared texts are under **List of abbreviations → Texts**. Script Player is off by default: enable it with **Enable Script Player (F7)** in that tab, then press **F7** in your text editor while Unified is running. The choice saves and applies immediately.
 
 On first launch, choose the interface language, built-in autocorrections, and automatic sentence capitalization. The optional English/Czech beginner guide leads to creating a first short form and can be reopened later from Files.
 
