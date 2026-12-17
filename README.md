@@ -4,9 +4,16 @@ Official public Windows binary releases of Zkratord. This repository intentional
 
 ## Download
 
-Download [Zkratord v2.8.27](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.8.27). The release page provides one complete Windows ZIP with Launcher, Unified, Zkrat, and Database executables.
+Download [Zkratord v2.9.0](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.9.0).
 
-This update fixes capitalization exceptions so that standalone `č.` and `p.` do not also match longer words such as `míč.` and `strop.`. It adds notebook system/media key passthrough and improved wake/unlock recovery without reloading vocabularies. The corner dot is green when ready, red when disarmed, and amber during recovery/loading. Minimize the Launcher to its icon by the Windows clock; a red circled cross indicates that Unified is not armed.
+- **New installation:** [Download the full Windows ZIP](https://github.com/proprepis/Zkratord-Releases/releases/download/v2.9.0/Zkratord-v2.9.0-windows.zip). Extract it into an empty location and run `Zkratord Launcher.exe`. Do not unpack this ZIP over your working copy: it contains blank templates.
+- **Existing installation:** [Download the update-only ZIP](https://github.com/proprepis/Zkratord-Releases/releases/download/v2.9.0/Zkratord-v2.9.0-windows-update-only.zip). Quit Zkratord, including the tray icon, and back up your installation. Extract into the parent of your existing `Zkratord` folder, allowing replacement of application files. If you renamed the folder, extract elsewhere first and copy the contents into it. This update leaves settings, vocabularies and scripts untouched.
+
+## What's new in 2.9.0
+
+Unified now finishes the previous word before switching to chords, including pending capitalization and abbreviations. The vocabulary editor adds **Test abbreviation** and **Undo**. The Launcher shows Unified by default; standalone Zkrat and Database controls remain available in Settings.
+
+The corner dot is green when ready, red when disarmed, and amber during recovery/loading. Minimize the Launcher to its icon by the Windows clock; a red circled cross indicates that Unified is not armed.
 
 Unified uses a single Start/Stop button. Prepared texts are under **List of abbreviations → Texts**. Script Player is off by default: enable it with **Enable Script Player (F7)** in that tab, then press **F7** in your text editor while Unified is running. The choice saves and applies immediately.
 
@@ -34,4 +41,4 @@ The complete ZIP includes `Zkratord Launcher.exe` at the top level. Unified, Zkr
 
 ## Integrity
 
-Compare the executables with SHA256SUMS.txt. The release notes also publish the SHA-256 digest of the complete ZIP archive.
+Use the release's `SHA256SUMS.txt` to check the downloaded ZIP. The copy inside `_Zkratord` lists the checksums of the executables.
