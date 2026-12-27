@@ -2,14 +2,23 @@
 
 Official public Windows binary releases of Zkratord. This repository intentionally contains no application source code or private vocabulary data.
 
-## Download
+## [Download Zkratord v2.9.1 for Windows](https://github.com/proprepis/Zkratord-Releases/releases/download/v2.9.1/Zkratord-v2.9.1-windows.zip)
 
-Download [Zkratord v2.9.0](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.9.0).
+Extract the **full ZIP** into a new writable folder and start **Zkratord Launcher.exe**. Keep the _Zkratord folder beside it. Do not unpack over a working installation. The files named *update-only* are for the built-in updater, not manual installation.
 
-- **New installation:** [Download the full Windows ZIP](https://github.com/proprepis/Zkratord-Releases/releases/download/v2.9.0/Zkratord-v2.9.0-windows.zip). Extract it into an empty location and run `Zkratord Launcher.exe`. Do not unpack this ZIP over your working copy: it contains blank templates.
-- **Existing installation:** [Download the update-only ZIP](https://github.com/proprepis/Zkratord-Releases/releases/download/v2.9.0/Zkratord-v2.9.0-windows-update-only.zip). Quit Zkratord, including the tray icon, and back up your installation. Extract into the parent of your existing `Zkratord` folder, allowing replacement of application files. If you renamed the folder, extract elsewhere first and copy the contents into it. This update leaves settings, vocabularies and scripts untouched.
+**Moving from 2.9.0 or earlier?** In your old Launcher choose **Files → Export complete setup**, then exit it, including its tray icon. Open the new Launcher and choose **Files → Import complete setup**. Keep the old folder until you have checked your libraries, shortcuts and Windows startup preference.
 
-## What's new in 2.9.0
+**Přechod z 2.9.0 a starších verzí:** Ve starém Zkratordu zvolte **Soubory → Exportovat kompletní nastavení**. Ukončete ho i v oznamovací oblasti. Celý ZIP rozbalte do **nové složky**. Spusťte **Zkratord Launcher.exe**, zvolte **Soubory → Importovat kompletní nastavení** a zkontrolujte slovníky, zkratky a spouštění s Windows. Starou složku zatím ponechte.
+
+## Automatic updates / Automatické aktualizace
+
+Zkratord now checks GitHub for signed updates at startup. Click the version number to see what's new, install now or on exit, turn off startup checks, or switch between installed versions. Local user data is backed up before switching. Versions share your current setup. Back up external files separately.
+
+Zkratord nově podporuje automatické aktualizace. Kliknutím na číslo verze si můžete přečíst novinky, zvolit čas aktualizace, vypnout automatické kontroly nebo se vrátit k dříve nainstalované verzi. Verze sdílejí aktuální nastavení a slovníky. Před změnou se místní data zálohují. Externí soubory zálohujte zvlášť.
+
+[Release notes / Podrobnosti o vydání](https://github.com/proprepis/Zkratord-Releases/releases/tag/v2.9.1)
+
+## Using Zkratord
 
 Unified now finishes the previous word before switching to chords, including pending capitalization and abbreviations. The vocabulary editor adds **Test abbreviation** and **Undo**. The Launcher shows Unified by default; standalone Zkrat and Database controls remain available in Settings.
 
@@ -23,22 +32,24 @@ On first launch, choose the interface language, built-in autocorrections, and au
 
 The public package contains two optional built-in autocorrection vocabularies:
 
-- `_Zkratord/Slovníky/data_CZ.csv`
-- `_Zkratord/Slovníky/data_ENG.csv`
+- `_Zkratord/UserData/Slovníky/data_CZ.csv`
+- `_Zkratord/UserData/Slovníky/data_ENG.csv`
 
 The following editable templates intentionally remain empty:
 
-- `_Zkratord/data.csv`
-- `_Zkratord/Data_secondary.csv`
-- `_Zkratord/Data/data.txt`
-- `_Zkratord/Data/koncovky.txt`
+- `_Zkratord/UserData/data.csv`
+- `_Zkratord/UserData/Data_secondary.csv`
+- `_Zkratord/UserData/Data/data.txt`
+- `_Zkratord/UserData/Data/koncovky.txt`
 
 Add your own abbreviations and chord data through Launcher, or select your existing libraries through Files > Libraries. Keep the extracted folder writable.
 
 ## Package contents
 
-The complete ZIP includes `Zkratord Launcher.exe` at the top level. Unified, Zkrat, Database, portable configuration, both built-in autocorrection vocabularies, empty editable templates, an empty `Scripts` folder, manuals, and SHA-256 checksums are kept in `_Zkratord`.
+The top-level Launcher manages signed program files in `_Zkratord/Versions`. Settings, vocabulary files and prepared texts are kept separately in `_Zkratord/UserData`. Manuals are in `_Zkratord`.
 
 ## Integrity
 
-Use the release's `SHA256SUMS.txt` to check the downloaded ZIP. The copy inside `_Zkratord` lists the checksums of the executables.
+Check your downloaded ZIP against `SHA256SUMS.txt`. A detached Ed25519 signature covers the exact bytes of that file. Zkratord also verifies signed update inventories against its built-in key. These are application signatures, not Windows Authenticode. Verify the public key fingerprint independently.
+
+Public key SHA-256 (raw bytes): `95e57aa2a28691d2bf726ec3698893c5f6631e8a8925599afd4825ecb28ba03d`.
